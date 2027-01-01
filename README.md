@@ -5,11 +5,14 @@ Computer Science Undergraduate | Aspiring AI Engineer & Software Developer
 
 ## About Me
 
-- B.E. Computer Science and Engineering
-- Graduation: 2027
-- Interested in AI/ML, software engineering and full-stack development
-- Currently strengthening DSA, Python, C++ and AI engineering
-- Building practical, real-world technology projects
+- ### About Me
+
+- CSE Undergraduate | Class of 2027
+- Aspiring Applied AI & Full-Stack Engineer
+- Exploring Generative AI, LLMs & Agentic AI
+- Building intelligent, real-world applications
+- Currently strengthening DSA and Software Engineering
+- Open to internships and project collaborations
 
 ## Technical Skills
 
