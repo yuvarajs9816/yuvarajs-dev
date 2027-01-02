@@ -1,5 +1,5 @@
 
-# Hi, I'm Yuvaraj S
+# Hi, I'm YUVARAJ S
 
 Computer Science Undergraduate | Aspiring AI Engineer & Software Developer
 
